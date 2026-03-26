@@ -142,7 +142,7 @@ lib/
 ### 1️⃣ Clone Project
 
 ```bash
-git clone <your-repo-link>
+git clone <https://github.com/Madhushree0420/AIDR-net>
 cd aidr_net
 ```
 
